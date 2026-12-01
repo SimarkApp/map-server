@@ -17,6 +17,6 @@ function createServer() {
 serveStdio(createServer, {
   onerror: (error) => console.error("Weather MCP Server error:", error),
 });
-console.error("Weather MCP Server running on stdio")
+console.error("Simark MCP Server running")
 
 
