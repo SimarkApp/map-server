@@ -3,20 +3,26 @@ import { McpServer } from '@modelcontextprotocol/server'
 import { serveStdio } from '@modelcontextprotocol/server/stdio'
 import { createResource } from './resource.ts'
 import { registerTools } from './tools.ts'
+import { handleInitialized } from './session.ts'
+
+const appName = 'Simark'
 
 function createServer() {
   const server = new McpServer({
-    name: 'Simark',
+    name: appName,
+    title: `${appName}\'s MCP server`,
+    websiteUrl: 'https://www.simark.link',
     version: '1.0.0',
   })
   createResource(server)
   registerTools(server)
+  handleInitialized(server)
   return server
 }
 
 serveStdio(createServer, {
-  onerror: (error) => console.error("Weather MCP Server error:", error),
+  onerror: (error) => console.error(`${appName} MCP Server error:`, error),
 });
-console.error("Simark MCP Server running")
+console.error(`${appName} MCP Server running`)
 
 
