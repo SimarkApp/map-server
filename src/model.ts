@@ -16,4 +16,18 @@ export interface INoteInfo {
   content?: string
 }
 
-export type INoteInfoMeta = Omit<INoteInfo, 'content'>
+export interface INoteBookInfo {
+  _id: string
+  name: string
+  createData: number
+  isDefault: boolean
+  sortNumber?: number
+  parentID?: string // notebook can be nest, parentID is parent notebook's _id
+  isFold?: boolean
+  local: boolean
+}
+
+export  interface INoteInfoMeta extends Omit<INoteInfo, 'content'> {
+  local: boolean
+  startContent: string
+}

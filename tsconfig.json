@@ -9,7 +9,7 @@
     "declaration": false,
     "declarationMap": false,
     "noUncheckedIndexedAccess": true,
-    "exactOptionalPropertyTypes": true,
+    "exactOptionalPropertyTypes": false,
     "allowImportingTsExtensions": true,
     "strict": true,
     "verbatimModuleSyntax": true,

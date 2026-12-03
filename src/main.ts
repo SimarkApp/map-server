@@ -2,8 +2,8 @@
 import { McpServer } from '@modelcontextprotocol/server'
 import { serveStdio } from '@modelcontextprotocol/server/stdio'
 import { createResource } from './resource.ts'
-import { registerTools } from './tools.ts'
 import { handleInitialized } from './session.ts'
+import { registerNoteTools } from './tools/notes.ts'
 
 const appName = 'Simark'
 
@@ -15,7 +15,7 @@ function createServer() {
     version: '1.0.0',
   })
   createResource(server)
-  registerTools(server)
+  registerNoteTools(server)
   handleInitialized(server)
   return server
 }
