@@ -20,10 +20,14 @@ export function buildUrl(path: string, qs: Record<string, any> = {}): string {
 }
 
 export async function fetchJSON<T = any>(path: string, qs: Record<string, any> = {}): Promise<T> {
-  const url = buildUrl(path, qs)
-  const resp = await fetch(url, { headers: getAuthHeaders() })
-  if (!resp.ok) {
-    throw new Error(`Fetch error [${resp.status}] ${resp.statusText}`)
+  try {
+    const url = buildUrl(path, qs)
+    const resp = await fetch(url, { headers: getAuthHeaders() })
+    if (!resp.ok) {
+      return {ok: false, msg: `Fetch error [${resp.status}] ${resp.statusText}`} as T
+    }
+    return (await resp.json()) as T
+  } catch {
+    return {ok: false, msg: 'MCP Server is offline right now, try to reconnect.'} as T
   }
-  return (await resp.json()) as T
 }

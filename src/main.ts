@@ -4,6 +4,8 @@ import { serveStdio } from '@modelcontextprotocol/server/stdio'
 import { createResource } from './resource.js'
 import { handleInitialized } from './session.js'
 import { registerNoteTools } from './tools/notes.js'
+import { registerNotebookTools } from './tools/notebooks.js'
+import { registerTagTools } from './tools/tags.js'
 
 const appName = 'Simark'
 
@@ -12,10 +14,12 @@ function createServer() {
     name: appName,
     title: `${appName}\'s MCP server`,
     websiteUrl: 'https://www.simark.link',
-    version: '1.0.0',
+    version: '1.0.1',
   })
   createResource(server)
   registerNoteTools(server)
+  registerNotebookTools(server)
+  registerTagTools(server)
   handleInitialized(server)
   return server
 }
