@@ -29,5 +29,4 @@ export interface INoteBookInfo {
 
 export  interface INoteInfoMeta extends Omit<INoteInfo, 'content'> {
   local: boolean
-  startContent: string
 }
