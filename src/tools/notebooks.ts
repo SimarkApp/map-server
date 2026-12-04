@@ -1,6 +1,6 @@
 import type { McpServer } from '@modelcontextprotocol/server'
-import { fetchJSON } from '../api.ts'
-import type { INoteBookInfo } from '../model.ts'
+import { fetchJSON } from '../api.js'
+import type { INoteBookInfo } from '../model.js'
 
 export function registerNotebookTools(server: McpServer) {
   server.registerTool(

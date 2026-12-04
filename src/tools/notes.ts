@@ -1,7 +1,7 @@
 import type { McpServer } from '@modelcontextprotocol/server'
 import { z } from 'zod'
-import type { INoteInfo, INoteInfoMeta } from '../model.ts'
-import { fetchJSON } from '../api.ts'
+import type { INoteInfo, INoteInfoMeta } from '../model.js'
+import { fetchJSON } from '../api.js'
 
 export function registerNoteTools(server: McpServer) {
   server.registerTool(

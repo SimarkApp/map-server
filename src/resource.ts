@@ -1,6 +1,6 @@
 import { ResourceTemplate, type McpServer } from "@modelcontextprotocol/server"
 import type { INoteInfo } from "./model.ts"
-import { fetchJSON } from "./api.ts"
+import { fetchJSON } from "./api.js"
 
 const noteDataDescription = `
 A note doc, note full bodies include in 'content' key. may include links to other note.

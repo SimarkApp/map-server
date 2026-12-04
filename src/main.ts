@@ -1,9 +1,9 @@
 #!/usr/bin/env node
 import { McpServer } from '@modelcontextprotocol/server'
 import { serveStdio } from '@modelcontextprotocol/server/stdio'
-import { createResource } from './resource.ts'
-import { handleInitialized } from './session.ts'
-import { registerNoteTools } from './tools/notes.ts'
+import { createResource } from './resource.js'
+import { handleInitialized } from './session.js'
+import { registerNoteTools } from './tools/notes.js'
 
 const appName = 'Simark'
 

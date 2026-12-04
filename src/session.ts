@@ -1,6 +1,6 @@
 import crypto from 'crypto'
 import type { McpServer } from '@modelcontextprotocol/server'
-import { fetchJSON } from './api.ts'
+import { fetchJSON } from './api.js'
 
 const HEARTBEAT_INTERVAL_MS = 30 * 1000
 

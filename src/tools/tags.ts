@@ -1,5 +1,5 @@
 import type { McpServer } from '@modelcontextprotocol/server'
-import { fetchJSON } from '../api.ts'
+import { fetchJSON } from '../api.js'
 
 export function registerTagTools(server: McpServer) {
   server.registerTool(

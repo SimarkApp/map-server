@@ -1,13 +1,25 @@
 {
   "name": "@simark/mcp-server",
   "version": "1.0.0",
-  "description": "",
-  "bin": "./src/main.ts",
-  "main": "./src/main.ts",
+  "description": "Simark's MCP server",
+  "homepage": "www.simark.link",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SimarkApp/mcp-server.git"
+  },
+  "bin": "./dist/main.js",
+  "main": "./dist/main.js",
+  "engines": {
+    "node": ">=24.0.0"
+  },
   "scripts": {
-    "start": "./src/main.ts",
+    "startDev": "./src/main.ts",
+    "start": "node ./dist/main.js",
+    "build": "tsc",
+    "tscheck": "tsc --noEmit",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
+  "files": ["dist"],
   "keywords": [],
   "author": "",
   "license": "ISC",
