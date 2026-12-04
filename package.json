@@ -1,5 +1,8 @@
 {
-  "name": "@simark/mcp-server",
+  "name": "@simarkapp/mcp-server",
+  "publishConfig": {
+    "access": "public"
+  },
   "version": "1.0.0",
   "description": "Simark's MCP server",
   "homepage": "www.simark.link",
