@@ -27,7 +27,7 @@ export async function fetchJSON<T = any>(path: string, qs: Record<string, any> =
       return {ok: false, msg: `Fetch error [${resp.status}] ${resp.statusText}`} as T
     }
     return (await resp.json()) as T
-  } catch {
-    return {ok: false, msg: 'MCP Server is offline right now, try to reconnect.'} as T
+  } catch(e: any) {
+      return {ok:false, msg:`Simark API unreachable: ${e?.cause?.code ?? e?.message ?? e}`} as T
   }
 }
