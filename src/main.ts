@@ -14,7 +14,7 @@ function createServer() {
     name: appName,
     title: `${appName}\'s MCP server`,
     websiteUrl: 'https://www.simark.link',
-    version: '1.0.3',
+    version: '1.0.4',
   })
   createResource(server)
   registerNoteTools(server)
